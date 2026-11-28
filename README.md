@@ -10,7 +10,7 @@ An agentic RAG application that drafts answers to customer security questionnair
 
 | | |
 | --- | --- |
-| **Status** | Deployed demo (not a production service). Built and evaluated 2026-11-28; evaluation rerun the same day against the current prompt |
+| **Status** | Deployed functional prototype (live demo, not a production service; no adoption claims). Built and evaluated 2026-11-28; evaluation rerun the same day against the current prompt |
 | **Business process** | Answering customer security and compliance questionnaires (sales, security and compliance teams) |
 | **Retrieval** | Agentic RAG, keyword search only (no embeddings, no vector database) |
 | **Stack** | TypeScript, Node.js 22 (`node:sqlite`, FTS5), MCP SDK (Streamable HTTP), Anthropic API (Claude Sonnet 5.5), Zod, Next.js, Docker Compose |
