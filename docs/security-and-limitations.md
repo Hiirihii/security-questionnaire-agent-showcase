@@ -19,7 +19,8 @@
 ## Limitations
 
 - Public pages only. NDA material (SOC 2, pentest reports, certificates) is not covered; "not found" does not mean "no".
-- Keyword search; vocabulary mismatch can miss evidence. Table content is flattened; the OpenAPI document is indexed as plain text.
+- Keyword search only (no embeddings, by design for this corpus size); vocabulary mismatch can miss evidence, and no comparison with embeddings was measured.
+- Prompt rules (for example separating outside knowledge) are not enforced in code, and the evaluation shows they are not always followed. Table content is flattened; the OpenAPI document is indexed as plain text.
 - Some Framery Connect pages are client-rendered and read from site JavaScript bundles, which may break when the site changes.
 - Ingestion is manual, with no scheduler; passage ids are stable only while a document is unchanged.
 - Sequential question processing, no caching, no memory across calls.
